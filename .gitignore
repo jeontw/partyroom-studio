@@ -1,0 +1,25 @@
+# frontend
+web/node_modules
+web/dist
+
+# backend
+api/build
+api/.gradle
+out
+
+# local config
+api/src/main/resources/application.properties
+.env
+web/.env
+api/.env
+
+# IntelliJ
+.idea
+*.iml
+
+# VSCode
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
